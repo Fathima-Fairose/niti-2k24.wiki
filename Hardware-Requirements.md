@@ -1,7 +1,7 @@
 # THE COMPONENTS REQUIRED FOR NITI IS : 
 ![ATMEGA 2560](https://commons.wikimedia.org/wiki/File:Arduino_Mega2560.jpg)
 
-### ATmega 2560 Microcontroller Specifications
+### A. ATmega 2560 
 
 The ATmega 2560 is an 8-bit AVR RISC-based microcontroller that powers the **NITI DEVELOPMENT BOARD**. It is designed to provide high performance with minimal power consumption, making it an ideal choice for embedded systems applications.
 
