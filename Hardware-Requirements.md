@@ -1,4 +1,5 @@
 # THE COMPONENTS REQUIRED FOR NITI IS : 
+![ATMEGA 2560](https://commons.wikimedia.org/wiki/File:Arduino_Mega2560.jpg)
 
 ### ATmega 2560 Microcontroller Specifications
 
