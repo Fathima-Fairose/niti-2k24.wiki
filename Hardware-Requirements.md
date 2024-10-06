@@ -91,7 +91,7 @@ The ATmega 2560 is versatile and well-suited for various applications, including
      >    Prototyping and educational platforms
      >   Communication interfaces and networking
 
-### 12. Development Tools
+### L. Development Tools
        > AVR GCC Toolchain: Compiler and development environment for C/C++ programming
        > AVR Dude: Tool for programming via SPI
        > Arduino IDE: Fully compatible with Arduino IDE for rapid prototyping and learning
